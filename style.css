@@ -1,0 +1,252 @@
+*{
+    padding:0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+:root {
+  --color-primary-dark: #37353E;
+  --color-secondary-dark: #44444E;
+  --color-accent: #715A5A;
+  --color-light-bg: #D3DAD9;
+}
+body {
+  background-color: var(--color-light-bg);
+  color: var(--color-primary-dark);
+  font-family: Arial, sans-serif;
+}
+.navbar {
+  width: 100%;
+  height: 90px;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  background-color: var(--color-primary-dark);
+  color: white;
+}
+.navbar h2 {
+  margin-left: 10px;
+}
+
+.navbar {
+  padding: 10px  10px;
+  background-color: var(--color-primary-dark);
+  color: white;
+}
+img{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}.sreach_bar {
+  margin-left: auto;
+  width: 350px;
+  height: 45px;
+  padding: 12px 15px;
+  background-color: white;
+  color: black;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.sreach_bar i {
+  margin-left: auto;
+}
+.sreach_bar input{
+ 
+    border: 2px solid white;
+    width: 340px;
+    height: 100%;
+}
+.id_img {
+  margin-left: 20px;
+}
+/* Container for sidebar + card */
+.main-container {
+    display: flex;
+    gap: 20px;
+   
+}
+.sidebar{
+    padding: 15px 15px;
+    width: 300px;
+    height: 650px;
+    background-color: var(--color-secondary-dark);
+   
+}
+.card {
+    flex: 1; /* take remaining space */
+    color: black;
+    background-color: rgb(209, 201, 201);
+    border-radius: 10px;
+    padding: 50px;
+    height: 600px;
+    margin-top: 50px;
+    margin-right: 100px;
+    padding-bottom: 20px;
+}
+button{
+  margin-left:20px ;
+  background-color: #715A5A;
+  color: white;
+  border: none;
+  padding: 15px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+   transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #5d5858;
+   transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+i{
+    margin-right: 10px;
+}
+h4{
+    margin-top: 15px;
+    margin-left: 10px;
+    color: white;
+}
+h6 a{
+    padding-top: 10px;
+    margin-left: 10px;
+    color: white;
+}
+.id{
+    padding-top: 30px;
+    margin-left: 10px;
+    display: flex;
+    flex-direction: row;
+
+}
+.S_con{
+    padding-top: 20px;
+    padding-bottom: 20px;
+    color: white;
+    padding-left: 20px;
+}
+.S_con i{
+    margin-right: 25px;
+}
+.S_con:hover{
+    background-color: gray;
+}
+p{
+    padding-top: 20px;
+    padding-bottom: 20px;
+    color: #37353E;
+}
+/* Form layout */
+.form {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+}
+/* Label styling */
+label {
+    font-size: 18px;
+    font-weight: 400;
+    padding-bottom: 10px;
+}
+/* Input and select styling */
+input, select {
+    width: 300px;
+    height: 40px;
+    padding: 5px 10px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+/* product PAge style*/
+.main_heading{
+    text-align: center;
+    margin-top: 20px;
+    padding-bottom: 40px;
+    color: var(--color-primary-dark);
+}
+.bar{
+    margin-top: 20px;
+    width: 80%;
+   margin-left: 120px;
+    height: 50px;
+    background-color: #76767a;
+    border-radius: 6px;
+    text-align: center;
+   padding-top: 10px;
+}
+.bar a{
+   
+   align-items: center;
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+.bar a:hover{
+    color: #715A5A;
+    text-decoration: underline;
+}
+.bar samp{
+    color: white;
+    font-size: 23px;
+    font-weight: 700;
+}
+/*.pro_container{
+ background-color:gray;
+ margin: 40px 50px ;
+border-radius: 4px;
+}
+.main_products_container{
+    
+    display: flex;
+    flex-direction: row;
+   
+}*/
+.pro_container{
+  background-color: gray;
+  margin: 40px 50px;
+  border-radius: 6px;
+  padding: 30px;
+
+  display: grid;
+  grid-template-rows: auto auto auto;
+  row-gap: 30px;
+}
+.main_products_container{
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+}
+.product_card{
+  background-color: #ccc;
+  border-radius: 6px;
+  padding: 15px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.product_card img{
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.product_price{
+  color: blue;
+  font-weight: 500;
+  margin-top: 5px;
+}
+
+.product_card img:hover{
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+.product_price:hover{
+    text-decoration: underline;
+}
